@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.grantleyzyf-spec/makeplum-mcp",
+  "title": "MakePlum Niche & GEO Intelligence",
+  "description": "Hosted MCP server with 8 read-only GEO audit, profitable AI teardown & low-KD keyword tools.",
+  "websiteUrl": "https://makeplum.com/atlas/mcp/",
+  "repository": {
+    "url": "https://github.com/grantleyzyf-spec/makeplum-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://makeplum.com/mcp"
+    }
+  ]
+}
