@@ -1,12 +1,14 @@
 # MakePlum Niche & GEO Intelligence MCP Server
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/makeplum-com?variant=verified)](https://m8ven.ai/mcp/makeplum-com?s=readme)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/grantleyzyf-spec/makeplum-mcp)
 
 Hosted Streamable HTTP MCP server exposing **8 read-only decision tools** for solo builders, indie hackers, SEO/GEO practitioners, and AI agents.
 
 - **Hosted Endpoint**: `https://makeplum.com/mcp`
 - **Documentation & Prepaid Credits**: [makeplum.com/atlas/mcp/](https://makeplum.com/atlas/mcp/)
 - **M8ven Verified Publisher**: [m8ven.ai/mcp/makeplum-com](https://m8ven.ai/mcp/makeplum-com)
+- **mcpservers.org Listing**: [mcpservers.org/servers/grantleyzyf-spec/makeplum-mcp](https://mcpservers.org/servers/grantleyzyf-spec/makeplum-mcp)
 - **Support**: `support@makeplum.com`
 
 ## Client Configuration
